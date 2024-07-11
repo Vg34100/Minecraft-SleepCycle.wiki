@@ -9,6 +9,7 @@ Use a bed as usual. Time will progress naturally while you sleep.
 - Progressive Time: Tick rate increases to simulate time progressing.
 - Crop Growth: The increase tick rate causes crops to grow faster.
 - Day Sleeping: You are able to rest during the day to progress time.
+
 ![2024-07-08_20 19 20](https://github.com/Vg34100/Minecraft-SleepCycle/assets/68827653/5ab3e3ff-40f6-4d38-94f7-a0111eb92d73)
 
 
