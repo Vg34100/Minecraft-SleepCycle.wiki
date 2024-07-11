@@ -6,7 +6,8 @@ Use a bed as usual. Time will progress naturally while you sleep.
 ### Details
 - Perspective: You will see a third-person view while sleeping.
 - Status Effects: Gain positive or negative effects based on sleep duration.
-- Progressive Time: Tick rate increases to simulate time progressing, like crops growing faster.
+- Progressive Time: Tick rate increases to simulate time progressing.
+- Crop Growth: The increase tick rate causes crops to grow faster.
 
 ## Status Effects
 ### Overview
