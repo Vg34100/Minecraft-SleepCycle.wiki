@@ -1,4 +1,4 @@
-# Usage
+# Overview
 ## Sleeping
 ### Overview
 Use a bed as usual. Time will progress naturally while you sleep.
