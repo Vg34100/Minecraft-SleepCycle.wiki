@@ -28,3 +28,9 @@ Track your sleeping habits in the statistics menu under the custom stats section
 - Well Rested Sleeps: Number of times you gained the "Well Rested" effect.
 - Tired Sleeps: Number of times you gained the "Tired" effect.
 - Health Regained: Total health regained from sleeping.
+
+### Advancements
+- Ready to Sleep: Crafting a bed.
+- Well Rested: Acquire the "Well Rested" effect.
+- Feeling Tired: Acquire the "Tired" effect.
+- Heavy Sleeper: Sleep for a long amount of time (6000 world ticks).
