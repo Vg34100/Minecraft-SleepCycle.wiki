@@ -1,0 +1,30 @@
+# Usage
+## Sleeping
+### Overview
+Use a bed as usual. Time will progress naturally while you sleep.
+
+### Details
+- Perspective: You will see a third-person view while sleeping.
+- Status Effects: Gain positive or negative effects based on sleep duration.
+
+## Status Effects
+### Overview
+Gain different effects based on how long you sleep.
+
+### Effects
+- Well Rested: Gained if you sleep for an optimal duration. Provides beneficial effects.
+- Tired: Gained if you oversleep. Provides negative effects.
+
+### Sound Cues
+- Well Rested Sound: Plays when you gain the "Well Rested" effect.
+- Tired Sound: Plays when you gain the "Tired" effect.
+
+## Custom Statistics
+### Overview
+Track your sleeping habits in the statistics menu under the custom stats section.
+
+### Statistics
+- Time Slept: Total time spent sleeping.
+- Well Rested Sleeps: Number of times you gained the "Well Rested" effect.
+- Tired Sleeps: Number of times you gained the "Tired" effect.
+- Health Regained: Total health regained from sleeping.
