@@ -2,6 +2,8 @@
 ## Overview
 Gain positive or negative status effects based on your sleep duration.
 
+![2024-07-08_20 14 19](https://github.com/Vg34100/Minecraft-SleepCycle/assets/68827653/cbd67afa-0ebd-4aa1-84f1-cccca0770ad4)
+
 ## Positive Effects
 - Well Rested: Gained if you sleep for an optimal duration. Provides beneficial effects such as increased regeneration and absorption hearts.
 ## Negative Effects
