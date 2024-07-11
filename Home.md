@@ -1,4 +1,4 @@
-##Sleep Cycle Mod
+Sleep Cycle Mod
 ===========
 Welcome to the official wiki for the Sleep Cycle Mod! This mod enhances the sleeping mechanics in Minecraft by introducing a more immersive and realistic experience. Instead of skipping the night, time progresses naturally while you sleep, and you gain various benefits or drawbacks based on the duration of your sleep.
 
